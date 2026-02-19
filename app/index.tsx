@@ -1,9 +1,15 @@
+import Button from '@/componentes/Button';
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import Card from '../componentes/Card';
 
 export default function HomeScreen() {
 
   const router = useRouter();
+
+  const handlePress = () => {
+    console.log("Botão Pressionado!");
+  }
 
   return (
     <View style={styles.container}>
@@ -27,7 +33,19 @@ export default function HomeScreen() {
         <Text style={styles.buttonText}>Ir para Sobre</Text>
       </TouchableOpacity>
 
+      <Button title="Salvar" onPress={handlePress} color="#fab2ddff" />
+      <Button title="Voltar" onPress={() => router.back()} color="#fab2ddff" />
+      <Button title="Excluir" onPress={handlePress} color="#ff4c61ff" />
+
+        <Card 
+  title="Sobre o Projeto"
+  description="Aplicativo desenvolvido para aprender navegação."
+/>
     </View>
+
+
+
+
   );
 }
 

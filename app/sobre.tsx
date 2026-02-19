@@ -1,8 +1,10 @@
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 
+
 export default function Sobre() {
   const router = useRouter();
+
 
   return (
     <View style={styles.container}>
@@ -19,6 +21,9 @@ export default function Sobre() {
       >
         <Text style={styles.buttonText}>Voltar</Text>
       </TouchableOpacity>
+
+    
+
     </View>
   );
 }
